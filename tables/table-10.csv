@@ -13,6 +13,6 @@ MultiHop-RAG,2024,Multi-hop RAG,"2,556 queries",Evidence aggregation,Iterative r
 CRAG,2024,End-to-end RAG,"4,409 QA, 5 domains",Web and KG APIs,Source routing,[133]
 FRAMES,2025,Multi-step RAG,824 questions,"Fact, fetch, reason",Iterative retrieval,[135]
 BrowseComp-Plus,2026,"Deep research, fixed corpus","100,195 documents, 830 queries",Agent plus retriever,Retriever ablations,[139]
-HERB,2025,Enterprise deep search,"39,190 artifacts","Heterogeneous sources, unanswerable queries",Multi-source hybrid,[117]
+HERB,2025,Enterprise deep search,"39,190 artefacts","Heterogeneous sources, unanswerable queries",Multi-source hybrid,[117]
 RAGRouter-Bench,2026,Routing,"4 corpora, 5 paradigms","Paradigm selection, token cost",Routing,[77]
 HoH,2025,Freshness,"96,124 QA pairs",Outdated evidence,Recency in fusion,[115]

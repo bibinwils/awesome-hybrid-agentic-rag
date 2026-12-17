@@ -4,7 +4,7 @@ Exact lookup,"""Error E-4031 on model X""","Manuals, tickets","Sparse first (BM2
 Semantic lookup,"""How do I claim travel expenses?""","Policies, wikis",Dense + sparse hybrid (CC or RRF) + cross-encoder,Single shot,"[24], [49], [57]"
 Reasoning-heavy,"""Why would this configuration fail under load?""","Technical docs, code",Query reasoning or expansion + dense + reasoning reranker,Single shot or short loop,"[64], [65], [124]"
 Multi-hop relational,"""Which customers of supplier S were affected by incident I?""",Docs + entities,"Graph (HippoRAG-style) + passages, or iterative dense retrieval",Router or RL policy,"[41], [45], [78], [83]"
-Global synthesis,"""What are the main themes in this year's customer complaints?""",Large collections,"Community or tree summaries (GraphRAG, RAPTOR)",Router to global mode,"[38], [42], [46]"
+Global synthesis,"""What are the main themes in this year's customer complaints?""",Large collections,"Community or tree summaries (GraphRAG, RAPTOR)",Router to global mode,"[38], [42], [45], [46] (mixed)"
 Aggregate or numeric,"""Open orders by region last quarter""",Databases,Text-to-SQL with schema retrieval; never passage RAG alone,"Tool call, read-only, user-scoped","[98], [102]"
 Table plus text,"""Delayed supplier in the Q3 table and the incident report""",Spreadsheets + documents,"Table retrieval (cells, schema) + passages; entity linking",Agent loop,"[103], [106]"
 Visually rich documents,"Scanned contracts, slide decks","PDFs, images",Visual late interaction (ColPali) + text hybrid,Single shot,[36]

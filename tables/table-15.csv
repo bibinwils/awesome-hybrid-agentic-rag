@@ -3,7 +3,7 @@ Benchmark,Condition,Metric,Reported values,Ref.
 CRAG,Best LLM alone; straightforward RAG; best industry RAG,Accuracy; answered without hallucination,At most 34%; 44%; 63%,[133]
 FRAMES,No retrieval vs multi-step retrieval,Accuracy,0.40 vs 0.66,[135]
 HERB,Best agentic RAG,Average score,32.96,[117]
-BrowseComp-Plus,Search-R1 + BM25; GPT-5 + Qwen3-Embedding-8B,Accuracy,3.86%; 70.1%,[139]
+BrowseComp-Plus,Search-R1-32B + BM25; GPT-5 + Qwen3-Embedding-8B,Accuracy,3.86%; 70.1%,[139]
 Spider 2.0 vs Spider 1.0 vs BIRD,o1-preview code agent,Success rate,21.3% vs 91.2% vs 73.0%,[98]
 RAGRouter-Bench,Random; best fixed; best router; oracle,Correct rate,39.06%; 39.32%; 43.69%; 60.83%,[77]
 "RAGRouter-Bench, MuSiQue factual",Naive RAG vs GraphRAG,Accuracy,11.1% vs 90.2%,[77]

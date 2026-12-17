@@ -1,6 +1,6 @@
 "# Table 3. Representative systems classified by the taxonomy (S = sparse, D = dense, LI = late interaction, G = graph, H = hierarchical summaries, St = structured, W = web search; KG = knowledge graph, DB = database). Columns cover axes A1 to A4; of A5, only row 38 addresses permissions and row 17 touches freshness, and A6 applies to evaluations rather than to systems."
 #,System,"Year, venue",A1 Modality,A2 Fusion or reranking,A3 Routing,A4 Control,Note,Ref.
-1,BM25,"2009, FnTIR",S,None,None,Single-shot,Robust zero-shot baseline,[18]
+1,BM25,"1994 (TREC-3); 2009 monograph, FnTIR",S,None,None,Single-shot,Robust zero-shot baseline,[18]
 2,"SPLADE, SPLADE++","2021 to 2022, SIGIR",S (learned),None,None,Single-shot,Expansion via vocabulary weights,"[20], [21]"
 3,DPR,"2020, EMNLP",D,None,None,Single-shot,Supervised bi-encoder,[24]
 4,Contriever,"2022, TMLR",D,None,None,Single-shot,Contrastive pre-training without labels,[26]
@@ -14,7 +14,7 @@
 12,Contextual retrieval,"2024, vendor report",S + D,RRF + reranker,None,Single-shot,Chunk-level context added before indexing,[57]
 13,Tensor-based reranking fusion,"2026, PVLDB",S + D + LI + full text,Tensor rerank,None,Single-shot,Trade-off study over 11 datasets,[53]
 14,RankGPT,"2023, EMNLP",Any,LLM listwise,None,Single-shot,Sliding-window permutation,[61]
-15,Rank1,"2025, preprint",Any,Reasoning reranker,None,Single-shot,Test-time compute for reranking,[64]
+15,Rank1,"2025, COLM",Any,Reasoning reranker,None,Single-shot,Test-time compute for reranking,[64]
 16,GraphRAG,"2024, preprint",G + H (communities),Map-reduce over summaries,Local versus global mode,Single-shot,Corpus-level sensemaking,[38]
 17,LightRAG,"2025, Findings EMNLP",G + D,Dual-level keys,Low versus high level,Single-shot,Incremental graph updates,[39]
 18,HippoRAG 2,"2025, ICML",G + D (passages),Personalised PageRank,None,Single-shot,"Associative, multi-hop",[41]
