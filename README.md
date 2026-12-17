@@ -247,3 +247,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 ### 1994
 
 - [50] E. A. Fox, J. A. Shaw, "Combination of multiple searches," TREC-2, NIST Special Publication 500-215, 1994, <https://trec.nist.gov/pubs/trec2/papers/txt/23.txt>.
+
+## License
+
+Released under the MIT License. See [LICENSE](LICENSE).
