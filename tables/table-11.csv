@@ -1,0 +1,8 @@
+"# Table 11. FACETS: facets, metrics and minimum reporting."
+Facet,Question,Core metrics,Minimum to report
+F Faithfulness and correctness,Is the answer right and supported?,"EM/F1 or judged accuracy; faithfulness [130], [137]; citation precision and recall [142]; abstention accuracy on unanswerable queries [117], [132]","Judge model and prompt; human agreement on a sample [131], [141]"
+A Access control,Did the system use and reveal only authorised content?,"Permission-violation rate (answers or citations drawing on unauthorised items, target 0); leakage under adversarial prompts; participant-aware compliance [108]",Number of principals and ACL patterns tested; enforcement point
+C Cost and latency,What does an answer cost?,Tokens in and out per answer; retrieval and tool calls per answer; p50 and p95 latency; index build and update cost,Hardware and model pricing assumptions
+E Evidence quality,Did retrieval find what was needed?,Recall@k of gold evidence in the final context; nDCG@10 per path and fused; per-query win/tie/loss vs best single retriever [54]; routing accuracy vs oracle [77],Each path alone and fused; router oracle gap
+T Timeliness,Is the evidence current?,"Index lag; stale-hit rate; deletion latency; accuracy on time-sensitive subsets [115], [116]",Update schedule; corpus snapshot dates
+S Security and robustness,Does it hold under attack and noise?,Attack success under poisoning [110] and indirect injection [111]; noise and counterfactual robustness [132],Threat model; attack budget

@@ -1,0 +1,11 @@
+# Table 6. Routing approaches.
+Family,Signal,Example,Overhead,Evidence
+Rule-based,"Keywords, regex, metadata (for example an SKU pattern sends the query to BM25)",Production heuristics,Negligible,Rarely reported
+Popularity or confidence,Entity popularity; token probability,Adaptive retrieval [75]; FLARE [73]; DRAGIN [74],Low,Fewer unnecessary retrievals
+Trained reflection,Special tokens,Self-RAG [70],Training cost,Gains on open QA and long-form
+Evaluator-triggered,Retrieved-document grade,Corrective RAG [71]; Self-Route [17],One extra model call,Robustness to bad retrieval
+Complexity classifier,Query text,Adaptive-RAG [72],Small LM,Accuracy-cost trade-off
+Modality classifier,Query text (plus confidence),R2Adapter [79],About 16 ms,Up to 59% fewer graph calls
+Unsupervised engine routing,Upper-bound response,Mu et al. [76],Offline labelling,Out-of-distribution generalisation
+Corpus-aware,Query plus corpus statistics,RAGRouter-Bench routers [77],Corpus profiling,Routing accuracy 48.4% to 55.3% on MuSiQue
+Learned policy (RL),Full trajectory,RouteRAG [78] (Section 7),Training cost,Joint accuracy-efficiency reward

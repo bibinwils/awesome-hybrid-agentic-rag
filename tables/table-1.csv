@@ -1,0 +1,18 @@
+# Table 1. Related surveys and how this one differs.
+Survey,Year,Focus,Hybrid fusion,Routing and agents,Enterprise layer,Evaluation protocol
+Gao et al. [2],2023,General RAG pipeline,Brief,Brief,No,Metrics list
+Peng et al. [7]; Han et al. [8]; Zhang et al. [145],2024 to 2025,Graph RAG,Graph only,Partial,No,Graph benchmarks
+Singh et al. [3],2025,Agentic RAG patterns,Minor,Yes,No,No
+Li et al. [4],2025,RAG and reasoning,Minor,Yes,No,Dataset list
+Mishra et al. [5],2026,SoK of agentic RAG,Minor,Yes,Risks,Critique of static evaluation
+Kamalipour et al. [10],2026,Vector versus graph RAG,Partial,Partial,No,No
+Mu et al. [12],2026,RAG security,No,No,Security only,Security benchmarks
+Kamat et al. [9]; Tang et al. [6],2026,General and agentic RAG,Partial,Yes,Governance noted,Metrics review
+Wampler et al. [11],2026,RAG architectures and trust frameworks,"Brief (sparse-dense hybrids, RRF)",Partial (adaptive and agentic architectures),"Trust, poisoning and governance; no access control",Frameworks and metrics reviewed
+Jiang et al. [144],2025,Retrieval and text structuring (KDD),"Sparse, dense and hybrid reviewed",Not a focus,No,Not a focus
+Sharma [148],2025,RAG architectures and robustness,Brief; hybrid mainly text plus knowledge graphs,Partial (retrieval-or-generation routing),No access control,Frameworks and benchmarks reviewed
+Xi et al. [146],2025,LLM-based deep search agents,Not a focus,Yes (architecture and optimisation),Not a focus,Benchmarks reviewed
+Deng et al. [147],2026,Data for agentic RAG (Findings ACL),Not a focus,Yes (training and evaluation data),Not a focus,Dataset and benchmark catalogue
+Chowdhury [151],2026,Routing between vector and graph RAG (preprint),"Merge-based hybrids reviewed (RRF, soft fusion)",Central (vector versus graph routers; RL mode choice),Open challenge only,"Oracle headroom, routing regret, reporting protocol"
+Sunil et al. [152]; Nandi et al. [153],2026,General RAG architectures,Sparse-dense hybrids and reranking reviewed,"Brief (rewriting, retrieval gating, agentic interaction style)",Brief mention of access-aware retrieval [152],Metrics and frameworks reviewed
+This survey,2026,Hybrid retrieval in agentic enterprise RAG,Central,Central,"Access, freshness, tenancy, poisoning, audit",FACETS protocol and checklist

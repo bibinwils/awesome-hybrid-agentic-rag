@@ -1,0 +1,8 @@
+# Table 2. The six axes and their categories.
+Axis,Categories,Typical design question,Section
+A1 Modality,"Sparse (fixed, learned); dense (single-vector); late interaction (multi-vector, visual); graph (entity, community, hierarchical); structured (SQL, tables, APIs)",Which index types hold the evidence?,"4, 8"
+A2 Fusion,"Rank fusion (RRF, CombSUM); score interpolation (convex combination); learned fusion; cross-encoder reranking; LLM reranking (pointwise, pairwise, listwise, reasoning)",How are candidate lists merged and ordered?,5
+A3 Routing,None (fixed pipeline); rule-based; classifier-based; LLM-based; corpus-aware; cost-aware,"Which retrievers, if any, should this query use?",6
+A4 Agentic control,Single-shot; iterative (retrieve-reason loops); self-reflective or corrective; planned decomposition; reinforcement-learned search policies; deep-research agents,"How many steps, and when to stop?",7
+A5 Enterprise layer,"Permission filtering (pre-, in-, post-retrieval); freshness and incremental indexing; multi-tenancy; poisoning and injection defences; provenance and audit","What must hold for every answer, whatever the score?",9
+A6 Evaluation,Retrieval metrics; end-to-end answer metrics; LLM-as-judge frameworks; robustness; enterprise and cost metrics,What evidence shows it works and is safe?,"10, 11"

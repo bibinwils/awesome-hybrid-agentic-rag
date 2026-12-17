@@ -1,0 +1,10 @@
+# Table 17. Reference architecture components mapped to FACETS.
+Component,F,A,C,E,T,S
+Connectors with ACLs and change events,,Yes,,,Yes,
+"Sparse, dense, graph, SQL paths as tools",,,Yes,Yes,,
+Policy and identity layer,,Yes,,,,Yes
+Fusion and reranking services,Yes,,Yes,Yes,,
+Router with budgets,,,Yes,Yes,,
+Agent loop with tool allow-lists,Yes,Yes,Yes,Yes,,Yes
+Verification and citation,Yes,,,,,Yes
+"Logging, replay and probes",Yes,Yes,Yes,Yes,Yes,Yes

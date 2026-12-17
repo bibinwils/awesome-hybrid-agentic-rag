@@ -1,0 +1,8 @@
+# Table 7. Agentic control paradigms.
+Paradigm,Learns what,Retriever mix,Typical cost,Representative work
+Prompted loop,Nothing (prompt only),Any tools,Several LLM calls,"ReAct [82], IRCoT [83], Iter-RetGen [94]"
+Compiled pipeline,Prompts and demonstrations,Any,Offline optimisation,DSPy [95]
+Fine-tuned retrieval use,Reading and citing under noise,Single,One model,"RAFT [93], Self-RAG [70], CoRAG [92]"
+RL search policy,When and what to search,Mostly single,Training on GPUs; several calls at inference,"Search-R1 [86], R1-Searcher [87], ReSearch [88], ZeroSearch [91]"
+RL modality policy,Which retriever and when,Dense + graph + hybrid,"As above, efficiency-rewarded",RouteRAG [78]
+Deep research,Long-horizon search and synthesis,Web plus readers,Tens of calls,"DeepResearcher [89], WebThinker [96], Search-o1 [90]"

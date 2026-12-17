@@ -1,0 +1,11 @@
+"# Table 14. Hybrid and agentic multi-hop QA (as reported, not re-run). EM / F1 averaged over each paper's benchmark set."
+System,Backbone,Retrieval mix,Benchmarks averaged,EM / F1,Ref.
+Search-R1 (as reported in [78]),Qwen2.5-3B,"Dense, RL policy",Five QA sets,40.4 / 49.3,"[86], [78]"
+Search-R1 (as reported in [78]),Qwen2.5-7B,"Dense, RL policy",Five QA sets,48.6 / 56.8,"[86], [78]"
+HippoRAG 2 (as reported in [78]),GPT-4o-mini,Graph + passages,Five QA sets,47.4 / 61.2,"[41], [78]"
+RouteRAG,Qwen2.5-3B,"Dense / graph / RRF hybrid, RL policy",Five QA sets,47.0 / 55.7,[78]
+RouteRAG,Qwen2.5-7B,"Dense / graph / RRF hybrid, RL policy",Five QA sets,51.9 / 60.6,[78]
+HippoRAG 2 alone (as reported in [79]),Llama-3.3-70B-Instruct,Graph + passages,"HotpotQA, 2Wiki, MuSiQue",55.4 / 65.8,[79]
+R2Adapter + HippoRAG 2,Llama-3.3-70B-Instruct,Routed passage or graph,"HotpotQA, 2Wiki, MuSiQue",56.3 / 66.9,[79]
+GraphRAG alone (as reported in [79]),Llama-3.3-70B-Instruct,Graph communities,"HotpotQA, 2Wiki, MuSiQue",43.3 / 54.0,[79]
+R2Adapter + GraphRAG,Llama-3.3-70B-Instruct,Routed passage or graph (about 45% to passages),"HotpotQA, 2Wiki, MuSiQue",49.7 / 60.0,[79]

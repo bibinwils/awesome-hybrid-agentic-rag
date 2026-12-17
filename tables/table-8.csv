@@ -1,0 +1,7 @@
+"# Table 8. Structured retrieval benchmarks and headline difficulty (as reported, not re-run)."
+Benchmark,Data,Size,Headline result,Ref.
+Spider,Cross-database SQL,200 databases,Saturated by 2024 (91.2% for an o1-preview agent per [98]),[97]
+BIRD,"Large, noisy databases",95 databases,ChatGPT 40.08% vs humans 92.96% execution accuracy,[99]
+Spider 2.0,"Enterprise warehouses, multi-dialect",632 tasks,o1-preview agent 21.3%,[98]
+STaRK,"Semi-structured KBs (products, papers, biomedicine)",Three KBs,Text and relational constraints combined,[104]
+"HybridQA, OTT-QA",Tables plus passages,About 70k and 45k questions,Requires cross-modal hops,"[106], [107]"

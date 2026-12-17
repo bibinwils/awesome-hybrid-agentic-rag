@@ -1,0 +1,8 @@
+"# Table 4. Modality profile (qualitative synthesis of [18], [20], [24], [34], [38], [42], [45], [46], [120])."
+Modality,Strong on,Weak on,Index cost,Update cost,Explainability
+Sparse (BM25),"Exact identifiers, rare terms, zero-shot","Paraphrase, multilingual",Low,Low (per document),High
+Learned sparse,Lexical plus expansion,"Very long documents, new jargon without retraining",Low to medium,Low,High
+Dense,"Paraphrase, semantic similarity","Exact strings, numbers, out-of-domain jargon",Medium (GPU encoding),Low,Low
+Late interaction,"Fine-grained matching, transfer",Storage and memory,High,Medium,Medium
+Graph,"Multi-hop relations, entity-centric and global questions","Simple lookups, extraction errors",Very high (LLM extraction),High,Medium (paths)
+Hierarchical summaries,Synthesis over long or many documents,"Precise facts, provenance",High (LLM summaries),High,Low to medium

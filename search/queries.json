@@ -1,0 +1,52 @@
+{
+ "survey": "Hybrid retrieval in agentic RAG",
+ "since": "2021-01-01",
+ "note": "Title and abstract search, mirroring the terms in the Scope and method paragraph. arXiv API syntax (abs: field); OpenAlex full-text search string.",
+ "queries": [
+  {
+   "id": "Q1 hybrid retrieval for RAG",
+   "arxiv": "abs:\"hybrid retrieval\" AND (abs:RAG OR abs:\"retrieval-augmented\")",
+   "openalex": "\"hybrid retrieval\" \"retrieval-augmented generation\""
+  },
+  {
+   "id": "Q2 rank fusion",
+   "arxiv": "(abs:\"rank fusion\" OR abs:\"reciprocal rank fusion\") AND (abs:retrieval OR abs:RAG)",
+   "openalex": "\"rank fusion\" retrieval"
+  },
+  {
+   "id": "Q3 reranking for RAG",
+   "arxiv": "abs:reranking AND (abs:RAG OR abs:\"retrieval-augmented\")",
+   "openalex": "reranking \"retrieval-augmented generation\""
+  },
+  {
+   "id": "Q4 query routing",
+   "arxiv": "(abs:\"query routing\" OR abs:\"adaptive retrieval\") AND (abs:RAG OR abs:\"retrieval-augmented\")",
+   "openalex": "\"query routing\" \"retrieval-augmented generation\""
+  },
+  {
+   "id": "Q5 agentic RAG",
+   "arxiv": "abs:\"agentic RAG\" OR (abs:agentic AND abs:\"retrieval-augmented\")",
+   "openalex": "\"agentic RAG\""
+  },
+  {
+   "id": "Q6 GraphRAG",
+   "arxiv": "abs:GraphRAG OR (abs:graph AND abs:\"retrieval-augmented generation\")",
+   "openalex": "GraphRAG"
+  },
+  {
+   "id": "Q7 text-to-SQL with RAG",
+   "arxiv": "abs:\"text-to-SQL\" AND (abs:RAG OR abs:\"retrieval-augmented\" OR abs:agent)",
+   "openalex": "\"text-to-SQL\" \"retrieval-augmented\""
+  },
+  {
+   "id": "Q8 access control in RAG",
+   "arxiv": "abs:\"access control\" AND (abs:RAG OR abs:\"retrieval-augmented\")",
+   "openalex": "\"access control\" \"retrieval-augmented generation\""
+  },
+  {
+   "id": "Q9 RAG evaluation",
+   "arxiv": "(abs:benchmark OR abs:evaluation) AND abs:\"retrieval-augmented generation\"",
+   "openalex": "\"retrieval-augmented generation\" benchmark evaluation"
+  }
+ ]
+}

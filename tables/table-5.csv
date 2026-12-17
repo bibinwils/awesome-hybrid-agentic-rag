@@ -1,0 +1,11 @@
+# Table 5. Fusion and reranking methods.
+Method,Input,Training needed,Cost per query,Main risk,Ref.
+"CombSUM, CombMNZ",Normalised scores,None,Negligible,Score scales differ across retrievers,[50]
+RRF,Ranks,None (k fixed),Negligible,Fusion tax when one retriever dominates,"[48], [54]"
+Convex combination,Normalised scores,Tune α (few labels),Negligible,Global α misfits some queries,[49]
+Tensor-based reranking fusion,Candidate union + token vectors,Pre-trained encoder,Low to medium,Storage for token vectors,[53]
+Cross-encoder,Query-document pairs,Supervised,Medium (one pass per candidate),Latency at large k,"[59], [60]"
+LLM pointwise or pairwise,Text,Prompt or fine-tune,High,Position and calibration bias,[66]
+LLM listwise,Windows of candidates,Prompt or distil,High,"Window truncation, cost","[61], [62]"
+Setwise,Small sets,Prompt,Medium to high,Effectiveness versus calls,[63]
+Reasoning reranker,Text,RL or distillation,Very high,"Latency, cost",[64]

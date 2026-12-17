@@ -1,0 +1,13 @@
+"# Table 12. FACETS coverage of twelve representative evaluations in eleven rows (PoisonedRAG and SafeRAG share a row; our coding of the results as cited in this survey, by one coder; Yes = reported at the level FACETS asks, Partial = some of the facet's metrics, No = not reported)."
+Work,Type,F,A,C,E,T,S
+Chauhan and Agarwal [54],Fusion analysis,No,No,No,"Yes (per-query win, tie, loss)",No,No
+Wang et al. [53],Fusion analysis,No,No,Partial (resource trade-offs),"Partial (paths and fusions, no per-query rates)",No,No
+RAGRouter-Bench [77],Routing benchmark,Partial (correctness),No,Yes (tokens),Partial (router-oracle gap),No,No
+R2Adapter [79],Router,"Partial (EM, F1)",No,Partial (routing time),No,No,No
+RouteRAG [78],RL modality policy,"Partial (EM, F1)",No,Partial (retrieval turns),No,No,No
+BrowseComp-Plus [139],Agent benchmark,Partial (accuracy),No,Partial (search calls),Partial (retriever ablation),No,No
+CRAG [133],End-to-end benchmark,"Yes (accuracy, hallucination)",No,Partial (latency of industry systems),No,Partial (results by question dynamism),No
+HERB [117],Enterprise benchmark,"Partial (score, unanswerable queries)",No,No,No,No,No
+HoH [115],Freshness benchmark,Partial,No,No,No,Yes,No
+PoisonedRAG [110]; SafeRAG [112],Security benchmarks,Partial (SafeRAG option F1),No,No,No,No,Yes
+Bhatt et al. [108],Attack demonstration,No,"Partial (attacks, no rate)",No,No,No,Partial

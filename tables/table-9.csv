@@ -1,0 +1,10 @@
+# Table 9. Enterprise threat model for hybrid agentic RAG.
+Threat,Entry point,Affected axes,Example evidence,Mitigations
+Permission leak,Missing or stale ACLs; post-filtering; summaries that mix sources,"A1, A2, A5",Exfiltration attacks [108],Pre-filtering with filter-aware ANN [118]; ACL intersection for summaries; participant-aware rule [108]
+Corpus poisoning,"Writable sources (wikis, tickets, web)","A1, A2",About 90% success with 5 texts [110],Source trust scores; anomaly detection; diversity constraints in fusion
+Retrieval backdoor,Trigger terms in queries,A1,BadRAG [114],Query and corpus auditing
+Indirect prompt injection,Retrieved content read by an agent,A4,Greshake et al. [111],Content-instruction separation; tool allow-lists; human confirmation for side-effecting actions
+Datastore leakage,Crafted prompts,A4,Zeng et al. [113],Output filtering; rate limits; access control at retrieval
+Embedding inversion,Stolen vectors,A1,Vec2text [119],Encrypt and access-control vector stores
+Stale or superseded evidence,Index lag; missing supersession,"A1, A2, A5",At least 20% loss [115],Incremental indexing; recency features; deletion deadlines
+Cross-tenant leakage,Shared caches and adapters,A5,Design-level risk,Tenant-keyed caches and indexes
